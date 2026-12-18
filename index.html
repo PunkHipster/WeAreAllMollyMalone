@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>We Are All Molly Malone</title>
+  <style>
+    :root {
+      --black: #111111;
+      --offwhite: #f4f1ea;
+      --red: #c8102e;
+      --border: 4px solid var(--black);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--offwhite);
+      color: var(--black);
+      font-family: 'Courier New', Courier, monospace;
+      line-height: 1.6;
+      padding: 1rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      border: var(--border);
+      background: #fff;
+      box-shadow: 8px 8px 0 var(--black);
+      overflow: hidden;
+    }
+
+    /* Quick Exit Safety Bar */
+    .safety-bar {
+      background: var(--black);
+      color: var(--offwhite);
+      padding: 0.6rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+
+    .exit-btn {
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.35rem 0.75rem;
+      border: 2px solid #fff;
+      text-transform: uppercase;
+      font-family: Impact, 'Arial Black', sans-serif;
+      letter-spacing: 0.5px;
+    }
+
+    .exit-btn:hover {
+      background: #fff;
+      color: var(--red);
+    }
+
+    /* Hero Section */
+    header {
+      background: var(--red);
+      color: #fff;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      border-bottom: var(--border);
+    }
+
+    h1 {
+      font-family: Impact, 'Arial Black', sans-serif;
+      font-size: clamp(2.2rem, 8vw, 3.8rem);
+      text-transform: uppercase;
+      line-height: 1;
+      letter-spacing: 1px;
+      text-shadow: 4px 4px 0 var(--black);
+    }
+
+    .subtitle {
+      margin-top: 0.75rem;
+      font-weight: bold;
+      background: var(--black);
+      color: var(--offwhite);
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+
+    /* Content Sections */
+    section {
+      padding: 1.75rem 1.5rem;
+      border-bottom: var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-family: Impact, 'Arial Black', sans-serif;
+      font-size: 1.8rem;
+      text-transform: uppercase;
+      background: var(--black);
+      color: var(--offwhite);
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      margin-bottom: 1rem;
+      transform: rotate(-1deg);
+    }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+
+    .callout {
+      background: var(--offwhite);
+      border-left: 8px solid var(--red);
+      padding: 1rem;
+      margin: 1.25rem 0;
+      font-weight: bold;
+    }
+
+    /* Resources Grid */
+    .resource-group {
+      margin-top: 1.5rem;
+    }
+
+    .resource-group h3 {
+      font-family: Impact, 'Arial Black', sans-serif;
+      font-size: 1.3rem;
+      color: var(--red);
+      text-transform: uppercase;
+      border-bottom: 2px solid var(--black);
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.25rem;
+    }
+
+    .resource-card {
+      border: 3px solid var(--black);
+      padding: 1rem;
+      margin-bottom: 1rem;
+      background: var(--offwhite);
+    }
+
+    .resource-card h4 {
+      font-family: Impact, 'Arial Black', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+    }
+
+    .resource-card p {
+      margin: 0.35rem 0 0.6rem 0;
+      font-size: 0.92rem;
+    }
+
+    .contact-line {
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .btn-link {
+      display: inline-block;
+      margin-top: 0.5rem;
+      background: var(--black);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .btn-link:hover {
+      background: var(--red);
+    }
+
+    footer {
+      background: var(--black);
+      color: var(--offwhite);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="safety-bar">
+      <span>In immediate danger? Call 911 (US) or 999/112 (IE/UK)</span>
+      <a href="https://www.google.com" class="exit-btn">Quick Exit</a>
+    </div>
+
+    <header>
+      <h1>We Are All<br>Molly Malone</h1>
+      <div class="subtitle">Stop Groping. Start Respecting.</div>
+    </header>
+
+    <section>
+      <h2>The Story of the Statue</h2>
+      <p>
+        Unveiled in 1988 for Dublin's millennium, the bronze statue of Molly Malone honors a fictional 17th-century fishmonger immortalized in Ireland's unofficial anthem. To many locals, she represents the resilience of working-class Dublin women.
+      </p>
+      <p>
+        Yet over the past decade, a tour-guide myth turned the statue into a target: tourists began lining up to grope her chest for "good luck." The repeated touching literally stripped the dark patina off the bronze, leaving her breasts polished bright gold.
+      </p>
+      <div class="callout">
+        The abuse became so severe that in 2025, Dublin City Council trialed on-site stewards to tell tourists "no touching," restored the damaged bronze in October 2025, and installed flowerbeds around the base to physically deter people from groping her.
+      </div>
+    </section>
+
+    <section>
+      <h2>Why It Matters</h2>
+      <p>
+        Defenders often brush off the groping as "just a statue" or a "harmless joke." It isn't. When society normalizes lining up to fondle the effigy of a working-class woman—turning her body into a public good-luck charm—it reinforces the exact same mindset behind street harassment, non-consensual touching, and the objectification of real women every day.
+      </p>
+      <p>
+        If a woman's body isn't respected even in bronze, it sends a message about how women are viewed in the real world. Respect shouldn't require a steward or a flowerbed.
+      </p>
+    </section>
+
+    <section id="help">
+      <h2>Get to a Safe Place</h2>
+      <p>If you or someone you know is in a dangerous situation, free and confidential help is available 24/7. You are not alone.</p>
+
+      <div class="resource-group">
+        <h3>United States</h3>
+
+        <div class="resource-card">
+          <h4>National Domestic Violence Hotline</h4>
+          <p>24/7 confidential support, safety planning, and local shelter connections.</p>
+          <div class="contact-line">Call: 1-800-799-SAFE (7233) | Text: "START" to 88788</div>
+          <a href="https://www.thehotline.org/" class="btn-link" target="_blank" rel="noopener">Visit thehotline.org</a>
+        </div>
+
+        <div class="resource-card">
+          <h4>RAINN (Sexual Assault Hotline)</h4>
+          <p>24/7 support from trained advocates and connections to local crisis centers.</p>
+          <div class="contact-line">Call: 1-800-656-4673</div>
+          <a href="https://www.rainn.org/" class="btn-link" target="_blank" rel="noopener">Visit rainn.org</a>
+        </div>
+      </div>
+
+      <div class="resource-group">
+        <h3>Ireland</h3>
+
+        <div class="resource-card">
+          <h4>Women's Aid Ireland</h4>
+          <p>24-hour National Freephone Helpline offering confidential support, information, and advocacy.</p>
+          <div class="contact-line">Call: 1800 341 900</div>
+          <a href="https://www.womensaid.ie/" class="btn-link" target="_blank" rel="noopener">Visit womensaid.ie</a>
+        </div>
+
+        <div class="resource-card">
+          <h4>Safe Ireland</h4>
+          <p>National network connecting women and children to 38 frontline domestic violence services and refuges across Ireland.</p>
+          <div class="contact-line">Emergency: 112 / 999 | 24hr Helpline: 1800 341 900</div>
+          <a href="https://www.safeireland.ie/" class="btn-link" target="_blank" rel="noopener">Visit safeireland.ie</a>
+        </div>
+
+        <div class="resource-card">
+          <h4>Rape Crisis Ireland / Dublin Rape Crisis Centre</h4>
+          <p>National 24-hour confidential helpline for survivors of sexual violence.</p>
+          <div class="contact-line">Call: 1800 77 88 88</div>
+          <a href="https://www.rapecrisisireland.ie/" class="btn-link" target="_blank" rel="noopener">Visit rapecrisisireland.ie</a>
+        </div>
+      </div>
+
+      <div class="resource-group">
+        <h3>United Kingdom</h3>
+
+        <div class="resource-card">
+          <h4>Refuge — National Domestic Abuse Helpline</h4>
+          <p>Free, confidential 24-hour helpline and live chat for women and children.</p>
+          <div class="contact-line">Call: 0808 2000 247</div>
+          <a href="https://refuge.org.uk/" class="btn-link" target="_blank" rel="noopener">Visit refuge.org.uk</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Note: Internet usage can be monitored. Use the Quick Exit button above or clear your browser history if needed.
+    </footer>
+  </div>
+
+</body>
+</html>
